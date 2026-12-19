@@ -1,0 +1,10 @@
+{
+  "name": "English Quest 5 - Grade 5",
+  "short_name": "English Quest 5",
+  "description": "Interactive English revision game for Grade 5, Jordanian curriculum, Semester 1. Teacher: Salam Alsahouri.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f5ff",
+  "theme_color": "#30256f",
+  "icons": []
+}
